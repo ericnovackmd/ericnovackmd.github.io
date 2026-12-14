@@ -10,7 +10,7 @@ Canonical page: https://ericnovackmd.github.io/
 
 ## Office, phone and hospitals
 
-- Office: OrthoArizona Deer Valley, 2902 W Agua Fria Fwy Ste 1090, Phoenix, AZ 85027.
+- Office: OrthoArizona Deer Valley, 2902 W Agua Fria Fwy, Suite 1090, Phoenix, AZ 85027.
 - Phone: 602-648-5444
 - Hospitals and surgery centers:
   - HonorHealth Deer Valley Medical Center
