@@ -73,6 +73,7 @@ General information, not medical advice.
 - [Patient questions (list of pages)](https://ericnovackmd.github.io/questions/)
 - [Does a broken ankle need surgery, and what does recovery look like?](https://ericnovackmd.github.io/questions/broken-ankle-surgery-recovery/)
 - [My child fell on an outstretched arm. Is it a broken wrist or forearm?](https://ericnovackmd.github.io/questions/childs-broken-wrist-or-forearm/)
+- [Torn rotator cuff: do I need surgery?](https://ericnovackmd.github.io/questions/torn-rotator-cuff-treatment/)
 
 ## Appointments
 
